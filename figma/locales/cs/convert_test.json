@@ -1,6 +1,7 @@
 {
-  "test_Hello_2": "Ahoj světe!",
+  "test_Hello_2": "Ahoj světe! ?",
   "Hello": "Ahoj",
+  "isForReset": "Pro reset 2",
   "new": "Nově přidáno",
   "sep 23": "Upraveno uživatelem lili"
 }
